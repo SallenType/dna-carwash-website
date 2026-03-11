@@ -3,6 +3,7 @@ import TestimonialCard from "@/components/TestimonialCard"
 import Navbar from "@/components/Navbar"
 import Hero from "@/components/Hero"
 import WhyChooseUs from "@/components/WhyChooseUs"
+import Pricing from "@/components/Pricing"
 
 export default function HomePage() {
   return (
@@ -15,6 +16,8 @@ export default function HomePage() {
         <WhyChooseUs/>
 
         <ServiceCard/>
+
+        <Pricing/>
 
       </main>
     </>
